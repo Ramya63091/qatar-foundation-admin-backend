@@ -1,0 +1,2 @@
+# Only Flask is required — everything else uses Python's standard library.
+Flask>=2.3
